@@ -40,15 +40,19 @@ R2=39 KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1431" height="958" alt="schmitt circuit" src="https://github.com/user-attachments/assets/665bcce9-8dce-4927-86e9-b96e98149374" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="962" alt="image" src="https://github.com/user-attachments/assets/cb45e68b-6043-45ea-b8fd-a0c18cb990fc" />
 
 
   **TABULATION:**
  
+<img width="1600" height="868" alt="image" src="https://github.com/user-attachments/assets/e080153f-8a6b-4263-b780-43e83c04236b" />
 
-**MODEL CALCULATION:**
+**Graph:**
+<img width="1070" height="1344" alt="image" src="https://github.com/user-attachments/assets/f29e8070-c3c1-4311-a1dc-718191f6eb48" />
 
 
 
