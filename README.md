@@ -40,19 +40,19 @@ R2=39 KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1431" height="958" alt="schmitt circuit" src="https://github.com/user-attachments/assets/665bcce9-8dce-4927-86e9-b96e98149374" />
+<img width="1280" height="866" alt="WhatsApp Image 2026-12-30 at 1 23 58 PM" src="https://github.com/user-attachments/assets/8e2c0210-5ce9-4f80-a637-840ed301bd73" />
 
 
   **MODEL GRAPH:**
-<img width="1600" height="962" alt="image" src="https://github.com/user-attachments/assets/cb45e68b-6043-45ea-b8fd-a0c18cb990fc" />
+<img width="1280" height="749" alt="WhatsApp Image 2026-12-30 at 1 23 59 PM" src="https://github.com/user-attachments/assets/e01338a9-3936-44ef-ba80-6b7c9db73b45" />
 
 
   **TABULATION:**
  
-<img width="1600" height="868" alt="image" src="https://github.com/user-attachments/assets/e080153f-8a6b-4263-b780-43e83c04236b" />
+<img width="1280" height="589" alt="WhatsApp Image 2026-12-30 at 1 24 00 PM" src="https://github.com/user-attachments/assets/c431da38-5d5f-4000-8b4e-38402c91b89a" />
 
 **Graph:**
-<img width="1070" height="1344" alt="image" src="https://github.com/user-attachments/assets/f29e8070-c3c1-4311-a1dc-718191f6eb48" />
+<img width="1118" height="1280" alt="WhatsApp Image 2026-12-30 at 1 24 06 PM" src="https://github.com/user-attachments/assets/e0b38c06-d796-4214-a13a-a65c41ff8d75" />
 
 
 
